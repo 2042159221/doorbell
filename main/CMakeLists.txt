@@ -1,0 +1,22 @@
+idf_component_register(SRCS 
+                        "main.c"
+                        "common/Com_debug.c"
+                        "common/Com_Config.c"
+                        "Inf/Inf_ES8311.c"
+                        "Inf/Inf_Key.c"
+                        "Inf/Inf_OV2640.c"
+                        "Inf/Inf_WS2812.c"
+                        "Inf/Inf_Lcd.c"
+                        "app/App_KeyRinging.c"
+                        "app/App_Communication.c"
+                        "driver/Driver_MQTT.c"
+                        "driver/Driver_WIFI.c"
+                        "driver/Driver_Websocket.c"
+                    INCLUDE_DIRS 
+                        ""
+                        "common"
+                        "Inf"
+                        "app"
+                        "driver"
+                    EMBED_FILES "dingdong.pcm"
+                    )

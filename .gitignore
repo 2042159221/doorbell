@@ -1,0 +1,27 @@
+# ESP-IDF generated files and downloaded components
+/build/
+/managed_components/
+/sdkconfig.old
+
+# Local IDE state
+/.vscode/settings.json
+/.vscode/ipch/
+/.vscode/.browse.c_cpp.db*
+/.cache/
+/.agents/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment and log files
+.env
+.env.*
+!.env.example
+*.log
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
